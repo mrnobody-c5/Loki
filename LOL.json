@@ -5,16 +5,6 @@
         "Allowoffline": true
     },
     {
-        "device_id": "x",
-        "expirydate": "13-12-2026",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "x",
-        "expirydate": "13-12-2026",
-        "Allowoffline": false
-    },
-    {
         "device_id": "PROID-E8F04AB637",
         "expirydate": "20-12-2026",
         "Allowoffline": false
